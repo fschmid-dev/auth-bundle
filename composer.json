@@ -1,0 +1,29 @@
+{
+  "name": "fschmid-dev/auth-bundle",
+  "description": "Central Authentication and SSO Logic for fschmid.dev ecosystem",
+  "type": "symfony-bundle",
+  "require": {
+    "php": "^8.2",
+    "symfony/config": "^6.4|^7.0",
+    "symfony/dependency-injection": "^6.4|^7.0",
+    "symfony/http-kernel": "^6.4|^7.0",
+    "symfony/security-bundle": "^6.4|^7.0",
+    "symfony/messenger": "^6.4|^7.0"
+  },
+  "suggest": {
+    "league/oauth2-server-bundle": "Required for Identity Provider functionality",
+    "knpuniversity/oauth2-client-bundle": "Required for Service Provider functionality"
+  },
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "FSchmidDev\\AuthBundle\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "FSchmid",
+      "email": "info@fschmid.dev"
+    }
+  ]
+}

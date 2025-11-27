@@ -1,0 +1,18 @@
+services:
+  # Default configuration for services in *this* file
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  # Makes classes in src/ available to be used as services
+  FSchmidDev\AuthBundle\:
+    resource: '../src/'
+    exclude:
+      - '../src/DependencyInjection'
+      - '../src/Entity/'
+      - '../src/Kernel.php'
+
+  # Explicitly configure the WebhookSigner to inject the global secret parameter
+  FSchmidDev\AuthBundle\Security\WebhookSigner:
+    arguments:
+      $secret: '%fschmid_auth.webhook_secret%'
